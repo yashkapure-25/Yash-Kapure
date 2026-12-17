@@ -12,23 +12,22 @@ export function About() {
 
       <div className="bio">
         <p>
-          I'm Yash Pramod Kapure, an AWS Cloud and DevOps Engineer
-          based in Mumbai, India, and an incoming Master's student
-          in Computer Science at Keele University, United Kingdom.
+          I'm Yash Pramod Kapure, an AWS Cloud and DevOps Engineer based in
+          Mumbai, India, and an incoming Master's student in Computer Science at
+          Keele University, United Kingdom.
         </p>
 
         <p>
-          My background in full-stack development shapes how I
-          approach cloud infrastructure. I enjoy understanding
-          how applications work, from the first browser request
-          to the underlying infrastructure that powers them.
+          My background in full-stack development shapes how I approach cloud
+          infrastructure. I enjoy understanding how applications work, from the
+          first browser request to the underlying infrastructure that powers
+          them.
         </p>
 
         <p>
-          I started by deploying Python and Django applications
-          on AWS. Today, I focus on infrastructure automation,
-          CI/CD pipelines, container orchestration, monitoring
-          and building reliable cloud environments.
+          I started by deploying Python and Django applications on AWS. Today, I
+          focus on infrastructure automation, CI/CD pipelines, container
+          orchestration, monitoring and building reliable cloud environments.
         </p>
       </div>
     </section>
@@ -59,7 +58,7 @@ export function Education() {
       },
       {
         threshold: 0.1,
-      }
+      },
     );
 
     if (timeline.current) {
@@ -73,20 +72,11 @@ export function Education() {
     <section className="wrap split" id="education">
       <h2>Education</h2>
 
-      <ol
-        ref={timeline}
-        className={visible ? "academic enter" : "academic"}
-      >
+      <ol ref={timeline} className={visible ? "academic enter" : "academic"}>
         {/* MASTER'S DEGREE */}
 
-        <li
-          className="school"
-          style={{ animationDelay: "0s" }}
-        >
-          <svg
-            aria-hidden="true"
-            viewBox="0 0 24 24"
-          >
+        <li className="school" style={{ animationDelay: "0s" }}>
+          <svg aria-hidden="true" viewBox="0 0 24 24">
             <path d="M2 9l10-5 10 5-10 5z" />
 
             <path d="M6 11v6q6 5 12 0v-6" />
@@ -96,25 +86,17 @@ export function Education() {
             <path d="M20 18h4" />
           </svg>
 
+          <h3>Master of Science (MSc) in Computer Science</h3>
+
+          <p>Keele University</p>
+
+          <p>Staffordshire, United Kingdom</p>
+
           <div className="term">
-            <time dateTime="2027-01">
-              January 2027
-            </time>
+            <time dateTime="2027-01">January 2027</time>
             {" · "}
-            Incoming
+            Present
           </div>
-
-          <h3>
-            Master of Science (MSc) in Computer Science
-          </h3>
-
-          <p>
-            Keele University
-          </p>
-
-          <p>
-            Staffordshire, United Kingdom
-          </p>
 
           <ul>
             <li>Cloud Technologies</li>
@@ -126,14 +108,8 @@ export function Education() {
 
         {/* BACHELOR'S DEGREE */}
 
-        <li
-          className="school"
-          style={{ animationDelay: "0.3s" }}
-        >
-          <svg
-            aria-hidden="true"
-            viewBox="0 0 24 24"
-          >
+        <li className="school" style={{ animationDelay: "0.3s" }}>
+          <svg aria-hidden="true" viewBox="0 0 24 24">
             <path d="M2 9l10-5 10 5-10 5z" />
 
             <path d="M6 11v6q6 5 12 0v-6" />
@@ -141,29 +117,16 @@ export function Education() {
             <path d="M22 9v7" />
           </svg>
 
+          <h3>Bachelor of Engineering (BE) in Computer Science and Design</h3>
+
+          <p>New Horizon Institute of Technology and Management</p>
+
+          <p>University of Mumbai · Thane, Maharashtra, India</p>
           <div className="term">
-            <time dateTime="2022-11">
-              November 2022
-            </time>
+            <time dateTime="2022-11">November 2022</time>
             {" – "}
-            <time dateTime="2026-06">
-              June 2026
-            </time>
+            <time dateTime="2026-06">June 2026</time>
           </div>
-
-          <h3>
-            Bachelor of Engineering (BE) in Computer
-            Science and Design
-          </h3>
-
-          <p>
-            New Horizon Institute of Technology and Management
-          </p>
-
-          <p>
-            University of Mumbai · Thane, Maharashtra, India
-          </p>
-
           <ul>
             <li>Software Development</li>
             <li>Data Structures and Algorithms</li>
@@ -175,21 +138,9 @@ export function Education() {
 
         {/* DIPLOMA */}
 
-        <li
-          className="school"
-          style={{ animationDelay: "0.6s" }}
-        >
-          <svg
-            aria-hidden="true"
-            viewBox="0 0 24 24"
-          >
-            <rect
-              x="3"
-              y="4"
-              width="18"
-              height="13"
-              rx="2"
-            />
+        <li className="school" style={{ animationDelay: "0.6s" }}>
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <rect x="3" y="4" width="18" height="13" rx="2" />
 
             <path d="m10 8-3 2.5 3 2.5" />
 
@@ -198,27 +149,17 @@ export function Education() {
             <path d="M12 17v4m-4 0h8" />
           </svg>
 
+          <h3>Diploma in Computer Engineering</h3>
+
+          <p>Dr. Babasaheb Ambedkar Technological University</p>
+
+          <p>Lonere, Raigad, Maharashtra, India</p>
+
           <div className="term">
-            <time dateTime="2019-08">
-              August 2019
-            </time>
+            <time dateTime="2019-08">August 2019</time>
             {" – "}
-            <time dateTime="2022-06">
-              June 2022
-            </time>
+            <time dateTime="2022-06">June 2022</time>
           </div>
-
-          <h3>
-            Diploma in Computer Engineering
-          </h3>
-
-          <p>
-            Dr. Babasaheb Ambedkar Technological University
-          </p>
-
-          <p>
-            Lonere, Raigad, Maharashtra, India
-          </p>
 
           <ul>
             <li>Computer Networking</li>
@@ -273,7 +214,8 @@ export function Skills() {
           <h3>Cloud infrastructure</h3>
 
           <Tools>
-            AWS EC2, VPC, S3, RDS, Lambda, Route 53, CloudFront, Elastic Load Balancing, Auto Scaling
+            AWS EC2, VPC, S3, RDS, Lambda, Route 53, CloudFront, Elastic Load
+            Balancing, Auto Scaling
           </Tools>
         </div>
 
@@ -281,7 +223,8 @@ export function Skills() {
           <h3>Infrastructure as code &amp; delivery</h3>
 
           <Tools>
-            Terraform, CloudFormation, Jenkins, GitHub Actions, Docker, Kubernetes
+            Terraform, CloudFormation, Jenkins, GitHub Actions, Docker,
+            Kubernetes
           </Tools>
         </div>
 
@@ -289,16 +232,15 @@ export function Skills() {
           <h3>Security &amp; monitoring</h3>
 
           <Tools>
-            IAM, Secrets Manager, CloudWatch, security groups, AWS Certificate Manager
+            IAM, Secrets Manager, CloudWatch, security groups, AWS Certificate
+            Manager
           </Tools>
         </div>
 
         <div>
           <h3>Systems &amp; scripting</h3>
 
-          <Tools>
-            Linux, NGINX, Python, Bash, DNS, HTTP, HTTPS, SSH
-          </Tools>
+          <Tools>Linux, NGINX, Python, Bash, DNS, HTTP, HTTPS, SSH</Tools>
         </div>
       </div>
     </section>
@@ -312,10 +254,7 @@ export function Skills() {
 export function Experience() {
   return (
     <div className="tint">
-      <section
-        className="wrap split"
-        id="experience"
-      >
+      <section className="wrap split" id="experience">
         <h2>Experience</h2>
 
         <div className="history">
@@ -324,28 +263,23 @@ export function Experience() {
               GenieUS Tech · Bengaluru, India · October 2024 – June 2025
             </div>
 
-            <h3>
-              AWS Cloud &amp; DevOps Intern
-            </h3>
+            <h3>AWS Cloud &amp; DevOps Intern</h3>
 
             <p>
-              I provisioned and managed AWS infrastructure
-              using Terraform and CloudFormation, including
-              EC2 instances, VPCs and S3 buckets.
+              I provisioned and managed AWS infrastructure using Terraform and
+              CloudFormation, including EC2 instances, VPCs and S3 buckets.
             </p>
 
             <p>
-              I built CI/CD pipelines using Jenkins and
-              GitHub Actions to automate application builds,
-              testing and container deployments with Docker
-              and Kubernetes.
+              I built CI/CD pipelines using Jenkins and GitHub Actions to
+              automate application builds, testing and container deployments
+              with Docker and Kubernetes.
             </p>
 
             <p>
-              I also implemented least-privilege IAM policies,
-              configured CloudWatch dashboards and investigated
-              application health, infrastructure performance
-              and resource costs.
+              I also implemented least-privilege IAM policies, configured
+              CloudWatch dashboards and investigated application health,
+              infrastructure performance and resource costs.
             </p>
           </article>
 
@@ -354,22 +288,18 @@ export function Experience() {
               Forage · Virtual Experience · January 2025
             </div>
 
-            <h3>
-              AWS APAC Solutions Architecture Job Simulation
-            </h3>
+            <h3>AWS APAC Solutions Architecture Job Simulation</h3>
 
             <p>
-              I designed a scalable AWS hosting architecture
-              using Elastic Beanstalk, Auto Scaling and
-              Elastic Load Balancing to address application
-              latency during traffic spikes.
+              I designed a scalable AWS hosting architecture using Elastic
+              Beanstalk, Auto Scaling and Elastic Load Balancing to address
+              application latency during traffic spikes.
             </p>
 
             <p>
-              I evaluated infrastructure costs and explained
-              architectural decisions, availability and
-              performance considerations to non-technical
-              stakeholders.
+              I evaluated infrastructure costs and explained architectural
+              decisions, availability and performance considerations to
+              non-technical stakeholders.
             </p>
           </article>
         </div>
