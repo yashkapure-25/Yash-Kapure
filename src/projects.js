@@ -3,17 +3,29 @@ export const projects = [
     title: "ResilioOps",
     month: "2026-12",
     image: "scale",
-    summary:
-      "Want a walkthrough of ResilioOps? Get in touch to discuss the project with me.",
-    tags: [],
-    tools: [],
-    topics: [],
-    links: [
-      [
-        "Request a walkthrough",
-        "mailto:ypkapure74@gmail.com?subject=ResilioOps%20walkthrough",
-      ],
+    summary: "A highly available AWS application with monitoring, secure access and automated checks.",
+    tags: ["AWS", "Flask", "GitHub Actions", "Prometheus"],
+    tools: ["EC2", "VPC", "Application Load Balancer", "IAM", "Systems Manager", "Gunicorn", "NGINX", "Linux"],
+    topics: [
+      ["Cloud infrastructure", "Deployed a Flask application on EC2 behind an Application Load Balancer in a custom VPC spanning two Availability Zones. Health checks returned HTTP 200 and the load balancer target was healthy."],
+      ["Security and operations", "Used security groups, IAM roles and AWS Systems Manager for keyless administration. Gunicorn and NGINX ran as persistent systemd services. NGINX restricted public access to metrics with HTTP 403 while health checks remained available."],
+      ["Automated checks", "GitHub Actions ran four passing tests for Flask endpoints and Prometheus metrics."]
     ],
+    links: [["GitHub repository", "https://github.com/yashkapure-25/ResilioOps"]]
+  },
+  {
+    title: "IntelliBug",
+    month: "2026-04",
+    image: "orbit",
+    summary: "A cloud-native AI platform for bug prioritization and workload-aware developer assignment.",
+    tags: ["Gemini API", "Supabase", "Firebase", "NLP"],
+    tools: ["Multi-tenant architecture"],
+    topics: [
+      ["Automated triage", "IntelliBug analyzes bug reports for severity, technical domain and estimated resolution time, then assigns developers based on skills and workload."],
+      ["Research findings", "Trials across two organizations classified 26 of 29 bug reports correctly. Processing cycles completed in under 16 seconds."],
+      ["Data and control", "The middleware works with existing databases, isolates tenants and allows managers to override assignments."]
+    ],
+    links: [["Read the published paper (PDF)", "/IJEDR2602360.pdf"]]
   },
   {
     title: "AWS 3-Tier Web Architecture",
@@ -59,7 +71,7 @@ export const projects = [
     summary:
       "I built a GitLab pipeline that packages a React portfolio with Vite, uploads the production files to S3 and serves them through CloudFront.",
     tags: ["GitLab CI/CD", "React", "Vite", "S3", "CloudFront"],
-    tools: ["IAM", "AWS CLI", "OIDC"],
+    tools: ["IAM", "AWS CLI"],
     links: [
       [
         "GitLab repository",
@@ -74,7 +86,7 @@ export const projects = [
       ],
       [
         "Deployment permissions",
-        "I configured an IAM deployment role and GitLab CI/CD variables. The deployment job uses OpenID Connect (OIDC) to authenticate with AWS and assume the role.",
+        "I configured an IAM deployment role and GitLab CI/CD variables.",
       ],
       [
         "Delivery",
