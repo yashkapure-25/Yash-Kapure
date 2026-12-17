@@ -38,7 +38,7 @@ export function mountGuide() {
     [
   "education new horizon institute study studied graduate graduation degree university college school diploma qualification academics engineering training masters master msc keele uk postgraduate bachelor",
   "Yash is an incoming Master of Science in Computer Science student at Keele University, United Kingdom, starting in January 2027. He completed his Bachelor of Engineering in Computer Science and Design at New Horizon Institute of Technology and Management, University of Mumbai, and holds a Diploma in Computer Engineering from Dr. Babasaheb Ambedkar Technological University.",
-  "#education"
+  "#education",
   "Explore education",
 ],
     [
