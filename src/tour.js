@@ -112,9 +112,10 @@ export function mountTour() {
     "Yash’s full-stack background helps him trace requests from the browser through to the database.",
   );
   annotate(".school", [
-    "Yash studied Computer Science and Design at New Horizon Institute of Technology and Management.",
-    "Yash completed a computer engineering diploma before his degree.",
-  ]);
+  "Yash is an incoming Master of Science in Computer Science student at Keele University, United Kingdom, starting in January 2027. His academic interests include cloud technologies, data management and web development.",
+  "Yash completed his Bachelor of Engineering in Computer Science and Design at New Horizon Institute of Technology and Management, affiliated with the University of Mumbai. He studied software development, artificial intelligence, algorithms and user experience design.",
+  "Yash completed his Diploma in Computer Engineering at Dr. Babasaheb Ambedkar Technological University. He developed his foundation in programming, computer networking, operating systems and database management.",
+]);
   const cargo = {
     code: "The editor shows a change being written before it goes to GitHub.",
     building: "Jenkins is building the Python wheel from the new commit.",
