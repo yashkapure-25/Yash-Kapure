@@ -1,0 +1,129 @@
+.lab .site-scene {
+  padding: 0;
+  stroke: none;
+  fill: none;
+  stroke-width: 1;
+}
+.site-scene .frame-only {
+  opacity: 0.42;
+}
+.site-scene
+  .service:is(:hover, :focus-visible, [aria-pressed="true"])
+  .outline {
+  stroke: #fff;
+  stroke-width: 3;
+}
+.site-scene
+  .service:is(:hover, :focus-visible, [aria-pressed="true"])
+  .frame-only {
+  opacity: 1;
+}
+.lab figure figcaption {
+  padding: 9px 4px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .floor-up {
+    animation: place-floor 1.15s ease-out both;
+  }
+  .roof-team {
+    transition: transform 0.8s ease-in-out;
+  }
+  .hammer {
+    animation: hammering 0.85s cubic-bezier(0.5, 0, 0.8, 0.4) infinite alternate;
+  }
+  .builder-person:nth-child(even) .hammer {
+    animation-delay: -0.65s;
+  }
+  .weld {
+    animation: welder 1.2s ease-in-out infinite alternate;
+  }
+  .sparkles {
+    animation: glow 0.42s infinite alternate;
+  }
+  .look-down {
+    transform-origin: 0 -40px;
+    animation: read-plan 2s infinite alternate;
+  }
+  .supply-run {
+    animation: wheelbarrow 3.2s ease-in-out infinite alternate;
+  }
+  .lift-cable {
+    animation: hoist 3.2s ease-in-out both;
+  }
+  .beam {
+    animation: set-beam 3.2s both;
+  }
+  .wire {
+    animation: signal 1s linear infinite;
+  }
+  .still *,
+  .finished .builder-person *,
+  .finished .supply-run {
+    animation-play-state: paused !important;
+  }
+  .finished .weld .sparkles {
+    visibility: hidden;
+  }
+  @keyframes place-floor {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+  }
+  @keyframes hammering {
+    from {
+      transform: rotate(-74deg);
+    }
+    to {
+      transform: rotate(71deg);
+    }
+  }
+  @keyframes welder {
+    to {
+      transform: rotate(22deg);
+    }
+  }
+  @keyframes glow {
+    from {
+      opacity: 0.18;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes read-plan {
+    to {
+      transform: rotate(17deg);
+    }
+  }
+  @keyframes wheelbarrow {
+    to {
+      transform: translateX(42px);
+    }
+  }
+  @keyframes hoist {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50%,
+    65% {
+      transform: translateY(var(--drop));
+    }
+  }
+  @keyframes set-beam {
+    0%,
+    60% {
+      opacity: 1;
+    }
+    65%,
+    100% {
+      opacity: 0;
+    }
+  }
+  @keyframes signal {
+    to {
+      stroke-dashoffset: -27;
+    }
+  }
+}

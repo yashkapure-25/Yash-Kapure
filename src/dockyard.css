@@ -1,0 +1,50 @@
+#contact .dockyard {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 18px;
+  margin: 42px auto 0;
+  max-width: 980px;
+  background: #182851;
+  border: 1px solid var(--line);
+}
+#contact .dockyard svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  stroke: none;
+  font-family: var(--sans);
+}
+#contact .voyage-control {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  background: #0b193ce6;
+  border: 1px solid #92bcf0;
+  border-radius: 20px;
+  padding: 7px 14px;
+  font: 500 0.88rem var(--sans);
+  color: white;
+}
+#contact .voyage-control:hover {
+  background: #22447a;
+}
+#contact .footline {
+  margin-top: 24px;
+}
+@media (max-width: 620px) {
+  #contact .dockyard {
+    margin-top: 34px;
+    border-radius: 12px;
+  }
+  #contact .dockyard svg {
+    width: 116%;
+    max-width: none;
+  }
+  #contact .voyage-control {
+    top: 5px;
+    right: 5px;
+    font-size: 0.76rem;
+    padding: 6px 9px;
+  }
+}

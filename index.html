@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Yash Kapure · AWS Cloud &amp; DevOps Engineer</title>
+    <meta
+      name="description"
+      content="Run an interactive CI/CD pipeline with Yash Kapure and explore his AWS projects, experience and résumé. Based in Mumbai, India."
+    />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;720;750&amp;family=Newsreader:opsz,wght@6..72,400&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap"
+      media="print"
+      onload="this.media = 'all'"
+    />
+    <link rel="icon" href="/mark.svg" />
+    <link
+      rel="preload"
+      href="/fonts/DMSans_700Bold.woff"
+      as="font"
+      type="font/woff"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/pipeline.css" />
+    <link rel="stylesheet" href="/factory.css" />
+    <link rel="stylesheet" href="/tour.css" />
+    <link rel="stylesheet" href="/studio.css" />
+    <script>
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.getItem("yash-palette") ||
+          (matchMedia("(prefers-color-scheme: dark)").matches
+            ? "night"
+            : "day");
+      } catch {}
+    </script>
+  </head>
+  <body id="top">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
