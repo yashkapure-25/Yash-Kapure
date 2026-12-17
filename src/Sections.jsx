@@ -46,7 +46,7 @@ export function Education() {
             <time dateTime="2022-11">Nov 2022</time> –{" "}
             <time dateTime="2026-06">Jun 2026</time>
           </div>
-          <h3>BE in Computer Science &amp; Design</h3>
+          <h3>Bachelor of Engineering in Computer Science & Design</h3>
           <p>New Horizon Institute of Technology and Management</p>
           <ul>
             <li>Artificial intelligence</li>
