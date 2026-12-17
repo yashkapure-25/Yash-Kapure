@@ -1,5 +1,5 @@
 import React, { useState, useRef, useLayoutEffect } from "react";
-import { projects } from "./projects";
+import { projects } from "./projects.js";
 function DateLabel({ month }) {
   const text = new Date(month + "-01T00:00:00Z").toLocaleDateString("en-US", {
     month: "short",
@@ -117,6 +117,14 @@ export function Projects() {
             <Card key={p.title} project={p} select={select} />
           ))}
         </div>
+        <section aria-labelledby="publications-title" style={{ marginTop: "3rem", borderTop: "1px solid var(--line)", paddingTop: "2rem" }}>
+          <h2 id="publications-title">Publications</h2>
+          <h3>IntelliBug: A Cloud-Native AI Middleware Platform for Automated Bug Prioritization and Developer Assignment</h3>
+          <p>In this paper, we evaluated IntelliBug across two organizations. It correctly classified 26 of 29 bug reports.</p>
+          <p><cite>International Journal of Engineering Development and Research (IJEDR)</cite>, Volume 14, Issue 2, April 2026, pages 547–554.</p>
+          <p>Paper ID IJEDR2602360 · ISSN 2321-9939</p>
+          <a style={{textDecoration:"underline",textUnderlineOffset:"4px"}} href="/IJEDR2602360.pdf" target="_blank" rel="noopener noreferrer">Read the published paper (PDF)</a>
+        </section>
       </section>
       <dialog
         ref={dialog}
