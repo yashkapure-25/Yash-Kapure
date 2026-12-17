@@ -214,15 +214,37 @@ Additional visual features include
 
 ### 🛡️ 01. ResilioOps
 
-**December 2026**
+#### Highly Available AWS Infrastructure with Monitoring & Automated Self-Healing
 
-One of my key featured DevOps projects.
+📅 December 2026
 
-Interested in exploring ResilioOps, its architecture, and implementation?
+A cloud infrastructure project focused on application reliability, secure networking, automated testing and operational resilience.
 
-[📩 Request a Project Walkthrough](mailto:ypkapure74@gmail.com?subject=ResilioOps%20Walkthrough)
+- Deployed a Python Flask application on Amazon EC2 using Gunicorn and Nginx.
+- Configured an Application Load Balancer with healthy targets and HTTP 200 responses.
+- Designed a custom VPC spanning two AWS Availability Zones.
+- Implemented IAM roles and AWS Systems Manager for keyless instance administration.
+- Automated four passing CI tests using GitHub Actions.
+- Integrated Prometheus client metrics for application monitoring.
+- Configured persistent Linux services using systemd.
+- Restricted public access to the `/metrics` endpoint while preserving application health checks.
 
----
+| Validation | Result |
+|---|---|
+| Application Health | ✅ HTTP 200 OK |
+| Load Balancer Target | ✅ Healthy |
+| CI Tests | ✅ 4/4 Passed |
+| Public Metrics Access | 🔒 HTTP 403 Forbidden |
+| Availability Zones | 2 |
+
+**Tech Stack**
+
+`AWS` `EC2` `VPC` `ALB` `IAM` `SSM` `Python`
+`Flask` `Gunicorn` `Nginx` `GitHub Actions`
+`Prometheus` `Linux`
+
+[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yashkapure-25/ResilioOps)
+
 
 ### 🔄 02. GitLab CI/CD Pipeline — AWS Portfolio Deployment
 
