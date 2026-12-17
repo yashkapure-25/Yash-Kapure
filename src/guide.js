@@ -470,14 +470,12 @@ export function mountGuide() {
 
   let speaking = false,
     busy = false,
-    latest = "",
     native = false,
     generate = null;
 
   const speech = window.speechSynthesis;
 
-  let hintTimer,
-    waveTimer,
+  let waveTimer,
     request = 0;
 
   const available = !!(
@@ -489,8 +487,6 @@ export function mountGuide() {
   // ==========================================
 
   function quiet() {
-    clearTimeout(hintTimer);
-
     if (available && speaking) speech.cancel();
 
     document.body.classList.remove("speaking");
@@ -516,42 +512,16 @@ export function mountGuide() {
 
   hear.hidden = !available;
 
-  listen(window, "pixel-hint", (event) => {
-    clearTimeout(hintTimer);
-
-    if (!speaking || !available) return;
-
-    if (event.detail) {
-      hintTimer = setTimeout(
-        () => speak(event.detail),
-        500
-      );
-    } else if (reply.hidden) {
-      quiet();
-    }
-  });
-
+  // Pointer and keyboard hints stay visual. Voice applies to future answers only.
+  $("hint").setAttribute("aria-live", "off");
+  hear.setAttribute("aria-label", "Read Pixel’s answers aloud");
+  hear.title = "Read answers aloud";
   hear.onclick = () => {
     quiet();
-
     speaking = !speaking;
-
-    hear.setAttribute(
-      "aria-pressed",
-      String(speaking)
-    );
-
-    hear.title = speaking
-      ? "Turn voice off"
-      : "Read explanations aloud";
-
-    hear.querySelector("span").textContent = speaking
-      ? "Voice on"
-      : "Voice off";
-
-    if (speaking) {
-      speak(latest || $("hint").textContent);
-    }
+    hear.setAttribute("aria-pressed", String(speaking));
+    hear.title = speaking ? "Turn voice off" : "Read answers aloud";
+    hear.querySelector("span").textContent = speaking ? "Voice on" : "Voice off";
   };
 
   // ==========================================
@@ -630,10 +600,7 @@ export function mountGuide() {
 
     input.placeholder = "Ask a follow-up…";
 
-    latest = text;
-
     wave();
-    speak(text);
   }
 
   function setBusy(value) {
@@ -659,7 +626,6 @@ export function mountGuide() {
     quiet();
 
     history.length = 0;
-    latest = "";
 
     answerText.textContent = "";
 
@@ -1131,6 +1097,7 @@ export function mountGuide() {
     }
 
     setBusy(false);
+    speak(text);
 
     if (
       document.activeElement === input ||
