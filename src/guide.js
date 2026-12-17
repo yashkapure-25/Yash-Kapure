@@ -36,11 +36,11 @@ export function mountGuide() {
       "About Yash",
     ],
     [
-      "education new horizon institute study studied graduate graduation degree university college school diploma qualification academics engineering training",
-      "Yash studied Computer Science & Design at New Horizon Institute of Technology and Management (2022–2026) after a Diploma in Computer Engineering at Dr. Babasaheb Ambedkar Technological University (2019–2022).",
-      "#education",
-      "Education",
-    ],
+  "education new horizon institute study studied graduate graduation degree university college school diploma qualification academics engineering training masters master msc keele uk postgraduate bachelor",
+  "Yash is an incoming Master of Science in Computer Science student at Keele University, United Kingdom, starting in January 2027. He completed his Bachelor of Engineering in Computer Science and Design at New Horizon Institute of Technology and Management, University of Mumbai, and holds a Diploma in Computer Engineering from Dr. Babasaheb Ambedkar Technological University.",
+  "#education"
+  "Explore education",
+],
     [
       "experience work professional internship intern job employer company genie bengaluru worked career",
       "At Genie Us Tech, Yash worked on AWS infrastructure with Terraform and CloudFormation. He automated tests and container deployments with Jenkins, Docker and Kubernetes, and monitored applications in CloudWatch.",
