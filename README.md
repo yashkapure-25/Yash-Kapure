@@ -15,7 +15,7 @@ An interactive DevOps portfolio that brings the software delivery lifecycle to l
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 
-[🌐 Portfolio](https://yash-kapure-cloud.packedalgae32.chatgpt.site) •
+[🌐 Portfolio](https://yashkapure.lives-in-the.cloud/) •
 [📄 Resume](public/Yash-Kapure-Resume.pdf) •
 [💼 LinkedIn](https://www.linkedin.com/in/yash-kapure-aws-devops-developer) •
 [📝 Blog](https://medium.com/@ypkapure74) •
